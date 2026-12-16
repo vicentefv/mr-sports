@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="600" viewBox="0 0 512 600">
+<defs><clipPath id="c-retro-azul"><path d="M176,44 Q256,100 336,44 L468,96 L506,226 L440,252 L418,190 L418,572 Q418,592 398,592 L114,592 Q94,592 94,572 L94,190 L72,252 L6,226 L44,96 Z"/></clipPath></defs>
+<path d="M176,44 Q256,100 336,44 L468,96 L506,226 L440,252 L418,190 L418,572 Q418,592 398,592 L114,592 Q94,592 94,572 L94,190 L72,252 L6,226 L44,96 Z" fill="#1F4E9C" stroke="#1a1a1a" stroke-width="6" stroke-linejoin="round"/>
+<g clip-path="url(#c-retro-azul)"><rect x="0" y="548" width="512" height="12" fill="#FFFFFF"/><rect x="0" y="578" width="512" height="12" fill="#FFFFFF"/></g>
+<path d="M176,44 Q256,100 336,44" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+<circle cx="350" cy="170" r="34" fill="#FFFFFF" stroke="#1a1a1a" stroke-width="4"/>
+<circle cx="350" cy="170" r="24" fill="#FFFFFF"/>
+<text x="256" y="330" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="58" text-anchor="middle" fill="#FFFFFF">MR</text>
+</svg>

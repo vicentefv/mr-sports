@@ -1,0 +1,27 @@
+.mr-map {
+  position: relative; isolation: isolate; overflow: hidden;
+  height: min(62vh, 620px); min-height: 420px; border-radius: 22px; background: #050505;
+}
+@media (max-width: 700px) { .mr-map { height: 60vh; min-height: 380px; border-radius: 16px; } }
+.mr-map .mr-map__gl { position: absolute; inset: 0; }
+.mr-map__gl .maplibregl-canvas { outline: none; }
+/* vinheta + grão por cima do mapa */
+.mr-map::before, .mr-map::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.mr-map::before { background: radial-gradient(120% 100% at 50% 45%, transparent 45%, rgba(0, 0, 0, .55) 85%, rgba(0, 0, 0, .85) 100%); }
+.mr-map::after {
+  opacity: .1; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.mr-map__labels { position: absolute; inset: 0; z-index: 3; pointer-events: none; overflow: hidden; }
+.mr-map__label {
+  position: absolute; left: 0; top: 0; opacity: 0; will-change: transform, opacity;
+  font: 700 clamp(15px, 1.5vw, 22px) / 1 'Playfair Display', Georgia, serif; letter-spacing: .01em; color: #fff;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, .9), 0 0 2px rgba(0, 0, 0, .9); white-space: nowrap;
+}
+.mr-map .maplibregl-ctrl-bottom-right { z-index: 5; }
+.mr-map .maplibregl-ctrl-attrib { background: transparent; color: rgba(255, 255, 255, .38); font: 10px / 1.4 Inter, system-ui, sans-serif; }
+.mr-map .maplibregl-ctrl-attrib a { color: inherit; }
+.mr-map .maplibregl-ctrl-attrib.maplibregl-compact { background: rgba(0, 0, 0, .35); }
+.mr-map .maplibregl-ctrl-attrib-button { filter: invert(1); opacity: .5; }
+.mr-map .maplibregl-cooperative-gesture-screen { z-index: 6; font-family: Inter, system-ui, sans-serif; }
+.mr-map--off::before { background: none; }

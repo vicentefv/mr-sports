@@ -1,0 +1,15 @@
+id,nome,clube,categoria,preco,preco_personalizada,tamanhos,imagem,ativo
+1,Lisboa FC 24/25 Casa,Lisboa FC,Camisolas,"16,50","20,00","S|M|L|XL",img/vermelha.svg,sim
+2,Lisboa FC 24/25 Alternativa,Lisboa FC,Camisolas,"16,50","20,00","S|M|L|XL",img/branca.svg,sim
+3,Porto Azul 24/25 Casa,Porto Azul,Camisolas,"16,50","20,00","S|M|L|XL",img/azul-branca.svg,sim
+4,Verde Norte 24/25 Casa,Verde Norte,Camisolas,"16,50","20,00","S|M|L|XL",img/verde-listas.svg,sim
+5,Sul Amarelo 90s Casa,Sul Amarelo,Antigas,"20,50","25,00","S|M|L|XL",img/amarela.svg,sim
+6,Lisboa FC 98/99 Retro,Lisboa FC,Antigas,"20,50","25,00","S|M|L|XL",img/retro-azul.svg,sim
+7,Preto Dourado 2004 Casa,Preto Dourado,Antigas,"20,50","25,00","S|M|L|XL",img/preta-dourada.svg,nao
+8,Verde Norte Crianca Casa,Verde Norte,Crianca,"18,50","21,00","4|6|8|10|12",img/verde-listas.svg,sim
+9,Porto Azul Crianca Casa,Porto Azul,Crianca,"18,50","21,00","4|6|8|10|12",img/azul-branca.svg,sim
+10,Lisboa FC Crianca Alternativa,Lisboa FC,Crianca,"18,50","21,00","4|6|8|10|12",img/branca.svg,sim
+11,Lisboa FC 24/25 Kit Adulto,Lisboa FC,Adulto,"22,50","","S|M|L|XL",img/vermelha.svg,sim
+12,Sul Amarelo Kit Adulto,Sul Amarelo,Adulto,"22,50","","S|M|L|XL",img/amarela.svg,sim
+13,Vale Roxo NBA,Vale Roxo,NBA,"25,00","","S|M|L|XL",img/nba-roxa.svg,sim
+14,Monte Roxo NBA,Monte Roxo,NBA,"25,00","","S|M|L|XL",img/nba-roxa.svg,sim

@@ -1,0 +1,25 @@
+id,nome,clube,categoria,preco,preco_personalizada,tamanhos,imagem,ativo
+1,Benfica 26/27 Pré-jogo Branca,Benfica,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/1.webp,sim
+2,Porto 26/27 Visitante,Porto,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/2.webp,sim
+3,Porto 26/27 Quarta Preta,Porto,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/3.webp,nao
+4,Porto 26/27 Especial Amarela,Porto,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/4.webp,sim
+5,Sporting 26/27 120.º Aniversário,Sporting,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/5.webp,sim
+6,Real Madrid 26/27 Manga Comprida Branca,Real Madrid,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/6.webp,sim
+7,Barcelona 27/28 Casa Manga Comprida,Barcelona,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/7.webp,sim
+8,Barcelona 27/28 Visitante Amarela,Barcelona,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/8.webp,sim
+9,Atlético Madrid 27/28 Casa,Atlético Madrid,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/9.webp,sim
+10,Manchester City 27/28 Casa,Manchester City,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/10.webp,sim
+11,Manchester City 27/28 Visitante,Manchester City,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/11.webp,sim
+12,Newcastle 26/27 Edição Especial,Newcastle,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/12.webp,sim
+13,Benfica 07/08 Retro Casa,Benfica,Antigas,"20,50","25,00",S|M|L|XL,img/yupoo/13.webp,sim
+14,Porto 07/08 Retro Casa,Porto,Antigas,"20,50","25,00",S|M|L|XL,img/yupoo/14.webp,sim
+15,Benfica 73/74 Retro Visitante,Benfica,Antigas,"20,50","25,00",S|M|L|XL,img/yupoo/15.webp,sim
+16,Rennes 96/97 Retro Casa,Stade Rennais,Antigas,"20,50","25,00",S|M|L|XL,img/yupoo/16.webp,sim
+17,Fulham 99/01 Retro Casa,Fulham,Antigas,"20,50","25,00",S|M|L|XL,img/yupoo/17.webp,sim
+18,Portugal 26 Edição Especial Branca,Portugal,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/18.webp,sim
+19,Alemanha 27/28 Casa,Alemanha,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/19.webp,sim
+20,Costa do Marfim 26 Laranja e Verde,Costa do Marfim,Camisolas,"16,50","20,00",S|M|L|XL,img/yupoo/20.webp,sim
+21,Porto 26/27 Criança Quarta Verde,Porto,Crianca,"18,50","21,00",4|6|8|10|12,img/yupoo/21.webp,sim
+22,Sporting 26/27 Criança Rosa,Sporting,Crianca,"18,50","21,00",4|6|8|10|12,img/yupoo/22.webp,sim
+23,Miami Heat 26/27 Vice City,Miami Heat,NBA,"25,00",,S|M|L|XL,img/yupoo/23.webp,sim
+24,Boston Celtics 20 Edição City Verde,Boston Celtics,NBA,"25,00",,S|M|L|XL,img/yupoo/24.webp,sim

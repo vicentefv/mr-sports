@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mr. Sports | For Collection</title>
+<meta name="description" content="Camisolas de futebol Mr.Sports. Escolhe, monta o pedido e envia pelo Instagram.">
+<meta name="theme-color" content="#050505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="img/brand/favicon.png">
+<link rel="apple-touch-icon" href="img/brand/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Mr. Sports, For Collection">
+    <img class="brand-mark" src="img/brand/logo-mark.png" alt="" width="311" height="310"><img class="brand-words" src="img/brand/logo-words.png" alt="" width="539" height="384">
+  </a>
+  <button id="cart-btn" class="cart-btn" type="button" aria-label="Abrir carrinho" aria-controls="cart" aria-expanded="false">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1.2 13H4.8L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    <span id="cart-count" class="count" aria-live="polite">0</span>
+  </button>
+</header>
+
+<div id="rack" class="rack" role="group" aria-label="Camisolas no varão"></div>
+<p id="load-error" class="load-error" role="alert" hidden></p>
+<aside id="hand" class="hand" aria-labelledby="h-title" inert>
+  <button id="h-toggle" class="h-head" type="button" aria-expanded="false" aria-controls="h-list">
+    <span id="h-title" class="h-title">Na mão <span class="h-count">(<span id="h-count">0</span>)</span></span>
+    <span class="h-chev" aria-hidden="true"></span>
+  </button>
+  <ul id="h-list" class="h-list"></ul>
+  <div class="h-foot">
+    <p id="h-msg" class="msg" aria-live="polite"></p>
+    <button id="h-add" class="btn btn-big" type="button" disabled>Adicionar ao carrinho</button>
+  </div>
+</aside>
+
+<p id="hint" class="hint">Arrasta para percorrer · clica numa camisola para a tirar</p>
+
+<div id="inspect" class="inspect" role="dialog" aria-modal="true" aria-labelledby="i-nome" hidden>
+  <div class="i-top">
+    <button id="i-back" class="i-back" type="button"><span aria-hidden="true">←</span> Voltar <kbd>Esc</kbd></button>
+    <div class="i-title">
+      <p id="i-clube" class="eyebrow"></p>
+      <h2 id="i-nome" class="title"></h2>
+      <p id="i-preco" class="price"></p>
+    </div>
+  </div>
+  <div class="i-bottom">
+    <div id="i-sizes" class="sizes" role="group" aria-label="Tamanho"></div>
+    <p class="i-hint">Arrasta para rodar · <kbd>←</kbd> <kbd>→</kbd></p>
+  </div>
+</div>
+
+<div id="backdrop" class="backdrop" hidden></div>
+
+<aside id="cart" class="cart" aria-labelledby="c-title" inert>
+  <div class="cart-head">
+    <h2 id="c-title" class="title">Carrinho</h2>
+    <button id="c-close" class="icon-btn" type="button" aria-label="Fechar carrinho">&times;</button>
+  </div>
+  <ul id="c-lines" class="lines"></ul>
+  <p id="c-empty" class="empty">O carrinho está vazio.</p>
+  <div class="cart-foot">
+    <label class="field">
+      <span class="label">Ponto de entrega</span>
+      <select id="c-ponto">
+        <option value="">Escolher…</option>
+        <option>Camarate</option>
+        <option>Lumiar</option>
+        <option>Odivelas</option>
+        <option>Outro, a combinar</option>
+      </select>
+    </label>
+    <p class="total"><span>Total</span><strong id="c-total">0,00€</strong></p>
+    <p class="note">Portes incluídos · Entrega 10–15 dias úteis</p>
+    <button id="c-send" class="btn btn-big" type="button" disabled>Enviar pedido pelo Instagram</button>
+  </div>
+</aside>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="shop.js"></script>
+</body>
+</html>
